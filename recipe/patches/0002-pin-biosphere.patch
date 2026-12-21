@@ -1,0 +1,23 @@
+diff --git a/Cargo.toml b/Cargo.toml
+index 00c33bd..18bda9d 100644
+--- a/Cargo.toml
++++ b/Cargo.toml
+@@ -15,7 +15,7 @@ name = "changeforest"
+ [dependencies]
+ ndarray = "0.16"
+ rand = "0.8"
+-biosphere = "0.4.0"
++biosphere = ">=0.4.0, <0.4.2"
+ 
+ [dev-dependencies]
+ rstest = "0.26"
+diff --git a/changeforest-r/src/rust/Cargo.toml b/changeforest-r/src/rust/Cargo.toml
+index bc9d341..734952b 100644
+--- a/changeforest-r/src/rust/Cargo.toml
++++ b/changeforest-r/src/rust/Cargo.toml
+@@ -12,4 +12,4 @@ name = 'changeforestr'
+ extendr-api = { version="0.8", features = ["ndarray"] }
+ changeforest = { path = "../../../" }
+ ndarray = "0.16"
+-biosphere = "0.4.0"
++biosphere = ">=0.4.0, <0.4.2"

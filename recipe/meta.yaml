@@ -14,6 +14,9 @@ source:
   # https://github.com/mlondschien/changeforest/releases/download/{{ version }}/{{ version }}.tar.gz
   # don't work.
   sha256: 1880cdb7fc1935e06fed8aefb36d600e8eed100a7b5fdad4c2c0c9722ac1c9ef
+  patches:
+    # biosphere 0.4.2 moved to ndarray 0.17, which clashes with changeforest's ndarray 0.16.
+    - patches/0002-pin-biosphere.patch
 
 build:
   number: 2
